@@ -1,0 +1,36 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#3645aa",
+        "activityBar.activeBorder": "#e7e7e7",
+        "activityBar.background": "#3645aa",
+        "activityBar.foreground": "#e7e7e7",
+        "activityBar.inactiveForeground": "#e7e7e799",
+        "activityBarBadge.background": "#300f14",
+        "activityBarBadge.foreground": "#e7e7e7",
+        "activityBarTop.activeBackground": "#3645aa",
+        "activityBarTop.activeBorder": "#e7e7e7",
+        "activityBarTop.background": "#3645aa",
+        "activityBarTop.foreground": "#e7e7e7",
+        "activityBarTop.inactiveForeground": "#e7e7e799",
+        "commandCenter.border": "#e7e7e799",
+        "commandCenter.foreground": "#e7e7e7",
+        "sash.hoverBorder": "#3645aa",
+        "statusBar.background": "#2a3583",
+        "statusBar.debuggingBackground": "#2a3583",
+        "statusBar.debuggingForeground": "#e7e7e7",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBar.inactiveBackground": "#2a3583",
+        "statusBarItem.hoverBackground": "#3645aa",
+        "statusBarItem.remoteBackground": "#c13e4e",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "titleBar.activeBackground": "#2a3583",
+        "titleBar.activeForeground": "#e7e7e7",
+        "titleBar.inactiveBackground": "#2a358399",
+        "titleBar.inactiveForeground": "#e7e7e799",
+        "sideBar.background": "#05060f"
+    },
+    "peacock.color": "#2a3583",
+    "errorLens.excludeWorkspaces": [
+        "D:\\MyFramework"
+    ]
+}

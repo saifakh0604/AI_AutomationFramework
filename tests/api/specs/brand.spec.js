@@ -5,7 +5,7 @@ import { logger } from "../../utils/Logger";
 const env = Env.env;
 const apiBaseUrl = Env.apiBaseUrl;
 
-test.only("GET All Brands", async({serviceFactory})=>{
+test("GET All Brands", async({serviceFactory})=>{
   const response =   await serviceFactory.brandService.getAllBrands(apiBaseUrl);
 
   expect(response.status()).toBe(200);

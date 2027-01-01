@@ -39,7 +39,7 @@ jobs:
         run: |
           SUITE="${{ inputs.suite || 'all' }}"
           if [ "$SUITE" = "ui" ]; then
-            npx playwright test --project=ui
+            xvfb-run --auto-servernum npx playwright test --project=ui --headed
           elif [ "$SUITE" = "api" ]; then
             npx playwright test --project=api
           else

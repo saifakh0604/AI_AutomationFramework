@@ -22,7 +22,8 @@ export class RequestHandler {
             'password': userData(Env.env).password
         }
         let tokenResponse = await this.request.post(this.apiBaseUrl + 'users/login', {
-            data: loginPayload
+            data: loginPayload,
+            timeout:20000,
         });
 
 

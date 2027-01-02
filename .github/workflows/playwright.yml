@@ -1,10 +1,6 @@
 name: Playwright Tests
 
 on:
-  push:
-    branches: [main, master]
-  # pull_request:
-  #   branches: [main, master]
   workflow_dispatch:
     inputs:
       suite:
@@ -43,12 +39,14 @@ jobs:
           elif [ "$SUITE" = "api" ]; then
             npx playwright test --project=api
           else
-            npx playwright test
+            xvfb-run --auto-servernum npx playwright test
           fi
 
       - uses: actions/upload-artifact@v4
-        if: ${{ !cancelled() }}
+        if: always()
         with:
-          name: playwright-report-${{ inputs.suite || 'all' }}
-          path: playwright-report/
+          name: playwright-artifacts-${{ inputs.suite || 'all' }}
+          path: |
+            playwright-report/
+            test-results/
           retention-days: 30

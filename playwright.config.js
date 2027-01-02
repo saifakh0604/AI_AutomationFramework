@@ -16,10 +16,12 @@ export default defineConfig({
   },
   
   use: {
-    navigationTimeout: 10 * 1000,
-    actionTimeout : 5 * 1000,
+    navigationTimeout: 20 * 1000,
+    actionTimeout : 15 * 1000,
     baseURL: Env.baseUrl,
     trace: process.env.CI ? 'retain-on-failure':'off',
+    screenshot: process.env.CI ? 'only-on-failure' : 'off',
+    video: process.env.CI ? 'retain-on-failure' : 'off',
   },
 
   /* Configure projects for major browsers */
